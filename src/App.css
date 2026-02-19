@@ -1,0 +1,77 @@
+.container {
+  max-width: 490px;
+  margin: 40px auto;
+  text-align: center;
+  background-color: white;
+  
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  color: black;
+}
+
+button {
+  padding: 8px;
+  margin: 8px;
+  cursor: pointer;
+  color:blue ;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  background-color: grey;
+  
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+  padding: 5px;
+  border-left: 5px solid;
+  
+}
+
+.plus {
+  border-color: rgb(147, 99, 99);
+  background-color: lightsalmon;
+}
+
+.minus {
+  border-color:rgb(163, 155, 110);
+  background-color: lightpink;
+}
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  border: 2px solid black;
+}
+
+.income,
+.expense {
+  width: 45%;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.income {
+  background: lightblue;
+}
+
+.expense {
+  background: palevioletred;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: gray;
+    font-family: Arial,sans-serif;
+}
+
+
